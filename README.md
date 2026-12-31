@@ -7,7 +7,7 @@ Stream one to six body slots into the MM127 lab scene over TCP. Each rig exposes
 ## First run with one participant
 
 1. Start Brekel Body v3 with your capture device. Confirm that a skeleton moves in Brekel and enable its TCP live stream on port **8844**.
-2. Add this repository's root to Unity Hub with Unity **6000.3.11f1** and open [Spatial Experience Lab 1-Player](Assets/Scenes/Spatial%20Experience%20Lab%201-Player.unity).
+2. Add this repository's root to Unity Hub with Unity **6000.7.1f1** and open [Spatial Experience Lab 1-Player](Assets/Scenes/Spatial%20Experience%20Lab%201-Player.unity).
 3. Select **[Brekel_Body_v3_TCP] Players**. Leave Host at `localhost` if Brekel runs on the same machine. Otherwise enter the Brekel computer's address. Match the port to the sender.
 4. Press Play and look for `[BrekelReceiver] Connected` in the Console. Raise one hand. The corresponding joint on **Brekel Body Default P1** should follow.
 
